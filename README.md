@@ -1,6 +1,6 @@
 # Java HTTP/JSON：从阶段 0 任务到本机服务
 
-仓库根目录直接含 pom.xml、src、checkpoints、exercises、samples 和本说明。第 00 课开始按正文逐步实现；检查点说明见 [CHECKPOINTS.md](CHECKPOINTS.md)。根目录是第 05 课最终版，学习时按课程正文逐步编写，不要直接从最终版开始。
+仓库根目录直接含 pom.xml、src、checkpoints、exercises、samples 和本说明。根目录是课程最终版，用于对照正文实现和运行结果。完整步骤、代码和操作命令以课程正文为准。检查点说明见 [CHECKPOINTS.md](CHECKPOINTS.md)。
 
 需要 JDK 21 和 Maven 3.9+、Git、curl。Windows 使用 PowerShell 7.4+。Spring Boot 固定 3.5.7，完整解析版本见 [DEPENDENCIES.txt](DEPENDENCIES.txt)，依赖与原创文件来源见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。首次构建需 Maven 仓库可访问或本机缓存已齐；源码包不携带第三方 JAR。
 
